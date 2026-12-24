@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Mushtaq Ahmad Saqi - Full-Stack Developer and Co-Founder at OpenPrep">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="878" height="238" rx="14"/>
+    </clipPath>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#D0D7DE" fill-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow-orange" cx="15%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="88%" cy="86%" r="46%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </linearGradient>
+    <style><![CDATA[
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      .glow-a {
+        animation: breatheA 8s ease-in-out infinite;
+      }
+      .glow-b {
+        animation: breatheB 9s ease-in-out infinite;
+      }
+      @keyframes breatheA {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes breatheB {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      .ping {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+      }
+      @keyframes ping {
+        0% { transform: scale(1); opacity: 0.8; }
+        75%, 100% { transform: scale(2.8); opacity: 0; }
+      }
+      .role {
+        opacity: 0;
+        transform: translateY(8px);
+        animation: cycleRole 9s ease-in-out infinite;
+      }
+      .role-1 { animation-delay: 0s; }
+      .role-2 { animation-delay: 3s; }
+      .role-3 { animation-delay: 6s; }
+      @keyframes cycleRole {
+        0% { opacity: 0; transform: translateY(8px); }
+        6% { opacity: 1; transform: translateY(0); }
+        27% { opacity: 1; transform: translateY(0); }
+        33% { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; transform: translateY(-8px); }
+      }
+      .sweep {
+        animation: barSweep 3.2s ease-in-out infinite;
+      }
+      @keyframes barSweep {
+        0% { transform: translateX(-60px); }
+        100% { transform: translateX(150px); }
+      }
+      .cursor {
+        animation: blink 1.1s step-end infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glow-a, .glow-b, .ping, .role, .sweep, .cursor {
+          animation: none;
+        }
+        .role-1 {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        .role-2, .role-3 {
+          opacity: 0;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Canvas & subtle texture -->
+    <rect x="0" y="0" width="880" height="240" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="880" height="240" fill="url(#dot-grid)"/>
+    <rect class="glow-a" x="0" y="0" width="880" height="240" fill="url(#glow-orange)"/>
+    <rect class="glow-b" x="0" y="0" width="880" height="240" fill="url(#glow-amber)"/>
+
+    <!-- Status Pill -->
+    <rect x="36" y="28" width="256" height="28" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <circle class="ping" cx="53" cy="42" r="4" fill="#16A34A"/>
+    <circle cx="53" cy="42" r="4" fill="#16A34A"/>
+    <text class="sans" x="67" y="46.5" font-size="12" font-weight="600" fill="#1F2328">Co-Founder @ OpenPrep · BS AI</text>
+
+    <!-- Primary Name -->
+    <text class="sans" x="36" y="102" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#1F2328">Mushtaq Ahmad Saqi</text>
+
+    <!-- Animated Role Cycler -->
+    <g>
+      <text class="sans role role-1" x="36" y="138" font-size="15.5" font-weight="600" fill="#EA580C">Full-Stack Developer &amp; Product Builder</text>
+      <text class="sans role role-2" x="36" y="138" font-size="15.5" font-weight="600" fill="#EA580C">Scaling OpenPrep · 12,000+ Exam Questions</text>
+      <text class="sans role role-3" x="36" y="138" font-size="15.5" font-weight="600" fill="#EA580C">Artificial Intelligence @ COMSATS Islamabad</text>
+    </g>
+
+    <!-- Subtitle -->
+    <text class="sans" x="36" y="172" font-size="13" fill="#57606A">Building accessible web platforms that help students</text>
+    <text class="sans" x="36" y="191" font-size="13" fill="#57606A">prepare smarter for university admissions &amp; exams.</text>
+
+    <!-- Animated Accent Underline -->
+    <clipPath id="bar-clip">
+      <rect x="36" y="210" width="144" height="3" rx="1.5"/>
+    </clipPath>
+    <rect x="36" y="210" width="144" height="3" rx="1.5" fill="#E5E7EB"/>
+    <g clip-path="url(#bar-clip)">
+      <rect x="36" y="210" width="144" height="3" fill="#EA580C" fill-opacity="0.78"/>
+      <rect class="sweep" x="36" y="210" width="54" height="3" fill="url(#bar-sweep)"/>
+    </g>
+
+    <!-- Right Developer Code Card -->
+    <rect x="512" y="26" width="332" height="188" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <line x1="512" y1="54" x2="844" y2="54" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="529" cy="40" r="4.5" fill="#FF5F56"/>
+    <circle cx="544" cy="40" r="4.5" fill="#FFBD2E"/>
+    <circle cx="559" cy="40" r="4.5" fill="#27C93F"/>
+    <text class="mono" x="828" y="44" text-anchor="end" font-size="11" fill="#57606A">mushtaq.profile.ts</text>
+
+    <!-- Code Body -->
+    <text class="mono" x="528" y="78" font-size="11.5">
+      <tspan fill="#CF222E">const</tspan><tspan fill="#1F2328"> </tspan><tspan fill="#953800">mushtaq</tspan><tspan fill="#57606A"> = {</tspan>
+    </text>
+    <text class="mono" x="528" y="99" font-size="11.5">
+      <tspan fill="#0550AE">  role</tspan><tspan fill="#57606A">: </tspan><tspan fill="#116329">"Full-Stack &amp; Co-Founder"</tspan><tspan fill="#57606A">,</tspan>
+    </text>
+    <text class="mono" x="528" y="120" font-size="11.5">
+      <tspan fill="#0550AE">  product</tspan><tspan fill="#57606A">: </tspan><tspan fill="#116329">"openprep.com.pk"</tspan><tspan fill="#57606A">,</tspan>
+    </text>
+    <text class="mono" x="528" y="141" font-size="11.5">
+      <tspan fill="#0550AE">  impact</tspan><tspan fill="#57606A">: </tspan><tspan fill="#116329">"12,000+ MCQs &amp; Mocks"</tspan><tspan fill="#57606A">,</tspan>
+    </text>
+    <text class="mono" x="528" y="162" font-size="11.5">
+      <tspan fill="#0550AE">  stack</tspan><tspan fill="#57606A">: [</tspan><tspan fill="#116329">"React"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#116329">"Node"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#116329">"Supabase"</tspan><tspan fill="#57606A">],</tspan>
+    </text>
+    <text class="mono" x="528" y="183" font-size="11.5">
+      <tspan fill="#0550AE">  exploring</tspan><tspan fill="#57606A">: </tspan><tspan fill="#116329">"TensorFlow (ML)"</tspan>
+    </text>
+    <text class="mono" x="528" y="204" font-size="11.5" fill="#57606A">};</text>
+    <rect class="cursor" x="546" y="193" width="6.5" height="13" rx="1" fill="#EA580C"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+</svg>

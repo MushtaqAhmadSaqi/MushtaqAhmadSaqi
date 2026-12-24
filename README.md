@@ -1,29 +1,75 @@
 <div align="center">
+  <a href="https://openprep.com.pk/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img src="./assets/hero-light.svg" alt="Mushtaq Ahmad Saqi — Full-Stack Developer &amp; Co-Founder @ OpenPrep" width="100%" />
+    </picture>
+  </a>
 
-# Mushtaq Ahmad Saqi
+  <br><br>
 
-**Full-Stack Developer &nbsp;·&nbsp; Co-Founder @ OpenPrep &nbsp;·&nbsp; BS Artificial Intelligence**
+  <a href="https://openprep.com.pk/">
+    <img src="https://img.shields.io/badge/OpenPrep-openprep.com.pk-EA580C?style=flat-square&amp;labelColor=18181B" alt="OpenPrep" />
+  </a>
+  <a href="https://www.linkedin.com/in/mushtaqahmad12/">
+    <img src="https://img.shields.io/badge/LinkedIn-mushtaqahmad12-0A66C2?style=flat-square&amp;labelColor=18181B" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/MushtaqAhmadSaqi?tab=followers">
+    <img src="https://img.shields.io/github/followers/MushtaqAhmadSaqi?label=Followers&amp;style=flat-square&amp;labelColor=18181B&amp;color=374151" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/MushtaqAhmadSaqi/COMSATSPrepHub">
+    <img src="https://img.shields.io/github/stars/MushtaqAhmadSaqi/COMSATSPrepHub?label=COMSATSPrepHub&amp;style=flat-square&amp;labelColor=18181B&amp;color=F97316" alt="COMSATSPrepHub Stars" />
+  </a>
+  <a href="https://github.com/MushtaqAhmadSaqi?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-374151?style=flat-square&amp;labelColor=18181B" alt="GitHub Repositories" />
+  </a>
 
-Building accessible web applications that improve how students prepare for exams.<br>
-Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and studying Artificial Intelligence at **COMSATS University Islamabad**.
+  <br><br>
 
-<br>
-
-[![OpenPrep](https://img.shields.io/badge/OpenPrep-openprep.com.pk-EA580C?style=flat-square&labelColor=18181B)](https://openprep.com.pk/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mushtaqahmad12-0A66C2?style=flat-square&labelColor=18181B)](https://www.linkedin.com/in/mushtaqahmad12/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-374151?style=flat-square&labelColor=18181B)](https://github.com/MushtaqAhmadSaqi?tab=repositories)
-
+  <p>
+    <a href="#overview"><strong>Overview</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#featured-work"><strong>Featured Work</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#technical-stack"><strong>Technical Stack</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#activity--streaks"><strong>Activity &amp; Streaks</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#connect"><strong>Connect</strong></a>
+  </p>
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-### What I Focus On
+### Overview
 
 - **Scaling [OpenPrep](https://openprep.com.pk/)** — leading engineering on a free entrance exam platform helping students across Pakistan prepare with **12,000+ practice questions**, detailed explanations, and mock exams.
 - **Building Practical Student Tools** — designing full-stack web apps like [COMSATSPrepHub](https://github.com/MushtaqAhmadSaqi/COMSATSPrepHub) that turn scattered study materials into focused, usable products.
-- **Advancing in AI & Software Engineering** — pursuing a degree in Artificial Intelligence at **COMSATS University Islamabad** while exploring machine learning with **TensorFlow**.
+- **Advancing in AI & Software Engineering** — pursuing a BS in Artificial Intelligence at **COMSATS University Islamabad** while exploring machine learning with **TensorFlow**.
 
----
+<details>
+  <summary><strong>Explore current engineering focus &amp; learning roadmap</strong></summary>
+
+  <br>
+
+  | Track | Current Direction |
+  | :--- | :--- |
+  | **Product Engineering** | Growing [OpenPrep](https://openprep.com.pk/) with reliable mock exam workflows, fast question browsing, and structured explanations |
+  | **Full-Stack Craft** | Building clean, maintainable apps across React, Vite, Tailwind CSS, Node.js, Express, Supabase, MySQL, and MongoDB |
+  | **AI &amp; Machine Learning** | Strengthening core AI foundations through BS AI coursework while experimenting with models in TensorFlow |
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 ### Featured Work
 
@@ -31,15 +77,26 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
   <tr>
     <td width="50%" valign="top">
       <h3>OpenPrep</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Live%20Production-16A34A?style=flat-square&amp;labelColor=18181B" alt="Live Production" />
+        <img src="https://img.shields.io/badge/Questions-12%2C000%2B-EA580C?style=flat-square&amp;labelColor=18181B" alt="12,000+ Questions" />
+      </p>
       <p><em>Co-Founder &amp; Lead Developer</em></p>
       <p>
         Free entrance exam preparation platform for students in Pakistan, covering major admissions tests including IBA Karachi's aptitude test and the MDCAT.
       </p>
       <ul>
-        <li><strong>12,000+ practice questions</strong> with structured answer explanations</li>
-        <li>Mock exam workflows designed for accessible, self-paced prep</li>
-        <li>End-to-end technical development and ongoing platform maintenance</li>
+        <li><strong>12,000+ practice questions</strong> with structured explanations</li>
+        <li>Mock exams built for accessible, self-paced preparation</li>
       </ul>
+      <details>
+        <summary><strong>Role &amp; platform highlights</strong></summary>
+        <ul>
+          <li>Own end-to-end technical development and ongoing platform maintenance</li>
+          <li>Design question-bank and exam flows spanning IBA Karachi aptitude and MDCAT prep</li>
+          <li>Collaborate with contributors to keep resources free and reliable for students</li>
+        </ul>
+      </details>
       <p>
         <a href="https://openprep.com.pk/"><strong>Live Platform ↗</strong></a>
         &nbsp;·&nbsp;
@@ -48,18 +105,27 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
     </td>
     <td width="50%" valign="top">
       <h3>COMSATSPrepHub</h3>
+      <p>
+        <img src="https://img.shields.io/github/last-commit/MushtaqAhmadSaqi/COMSATSPrepHub?label=Last%20Commit&amp;style=flat-square&amp;labelColor=18181B&amp;color=374151" alt="Last Commit" />
+        <img src="https://img.shields.io/github/languages/top/MushtaqAhmadSaqi/COMSATSPrepHub?style=flat-square&amp;labelColor=18181B&amp;color=F97316" alt="Top Language" />
+      </p>
       <p><em>Creator &amp; Full-Stack Developer</em></p>
       <p>
         Exam preparation web app built for COMSATS University students to organize revision and track academic standing from one dashboard.
       </p>
       <ul>
-        <li>Browse university past papers organized by subject</li>
-        <li>Generate targeted practice quizzes powered by AI</li>
-        <li>Calculate semester and cumulative GPAs (CGPA)</li>
+        <li>Subject-wise past papers and AI-generated practice quizzes</li>
+        <li>Integrated semester and cumulative GPA (CGPA) calculator</li>
       </ul>
-      <p>
-        <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Supabase</code>
-      </p>
+      <details>
+        <summary><strong>Core features &amp; stack</strong></summary>
+        <ul>
+          <li>Browse university past papers organized by subject</li>
+          <li>Generate targeted practice quizzes powered by AI</li>
+          <li>Calculate semester and cumulative GPAs in one place</li>
+          <li>Built with <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Supabase</code></li>
+        </ul>
+      </details>
       <p>
         <a href="https://github.com/MushtaqAhmadSaqi/COMSATSPrepHub"><strong>View Repository ↗</strong></a>
       </p>
@@ -67,7 +133,21 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
   </tr>
 </table>
 
----
+<details>
+  <summary><strong>More repositories &amp; academic work</strong></summary>
+
+  <br>
+
+  - **[University-Task](https://github.com/MushtaqAhmadSaqi/University-Task)** — Daily coursework, labs, and problem-solving exercises from my BS Artificial Intelligence program.
+  - **[All Repositories](https://github.com/MushtaqAhmadSaqi?tab=repositories)** — Browse the full collection of experiments, coursework, and shipped web projects.
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 ### Technical Stack
 
@@ -78,9 +158,13 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
 | **Languages & Tools** | ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=FFFFFF) ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) |
 | **Currently Exploring** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-18181B?style=flat-square&logo=tensorflow&logoColor=FF6F00) |
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-### Contribution Activity
+### Activity & Streaks
 
 <div align="center">
   <picture>
@@ -101,6 +185,32 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
 
 <br>
 
+<details>
+  <summary><strong>Expand 30-day commit activity graph</strong></summary>
+
+  <br>
+
+  <div align="center">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MushtaqAhmadSaqi&amp;bg_color=0D1117&amp;color=8B949E&amp;line=F97316&amp;point=FBBF24&amp;area=true&amp;area_color=F97316&amp;hide_border=false&amp;radius=8"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MushtaqAhmadSaqi&amp;bg_color=FFFFFF&amp;color=57606A&amp;line=EA580C&amp;point=F97316&amp;area=true&amp;area_color=EA580C&amp;hide_border=false&amp;radius=8"
+      />
+      <img
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MushtaqAhmadSaqi&amp;bg_color=FFFFFF&amp;color=57606A&amp;line=EA580C&amp;point=F97316&amp;area=true&amp;area_color=EA580C&amp;hide_border=false&amp;radius=8"
+        alt="30-day GitHub commit activity graph for Mushtaq Ahmad Saqi"
+      />
+    </picture>
+  </div>
+
+</details>
+
+<br>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MushtaqAhmadSaqi/MushtaqAhmadSaqi/output/github-contribution-grid-snake-dark.svg" />
@@ -110,11 +220,19 @@ Leading technical development at **[OpenPrep](https://openprep.com.pk/)** and st
 </div>
 
 <div align="center">
-  <a href="https://github.com/MushtaqAhmadSaqi?tab=overview">View full contribution history ↗</a>
+  <a href="https://github.com/MushtaqAhmadSaqi?tab=overview"><strong>View full contribution history ↗</strong></a>
 </div>
 
----
+<br>
+
+### Connect
 
 <div align="center">
-  <sub>Open to engineering collaborations, educational tech projects, and meaningful conversations — connect on <a href="https://www.linkedin.com/in/mushtaqahmad12/">LinkedIn</a>.</sub>
+  <a href="https://www.linkedin.com/in/mushtaqahmad12/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img src="./assets/footer-light.svg" alt="Open to engineering collaborations, EdTech projects &amp; meaningful conversations — connect on LinkedIn" width="100%" />
+    </picture>
+  </a>
 </div>

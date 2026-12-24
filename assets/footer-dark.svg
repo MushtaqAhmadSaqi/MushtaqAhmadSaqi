@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 108" width="880" height="108" role="img" aria-label="Connect with Mushtaq Ahmad Saqi on LinkedIn">
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="878" height="106" rx="12"/>
+    </clipPath>
+    <style><![CDATA[
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      }
+      .wave-a {
+        animation: driftA 12s linear infinite;
+      }
+      .wave-b {
+        animation: driftB 18s linear infinite reverse;
+      }
+      @keyframes driftA {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-880px); }
+      }
+      @keyframes driftB {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-880px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-a, .wave-b {
+          animation: none;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="880" height="108" fill="#0D1117"/>
+
+    <!-- Layered seamless animated sine waves (1760px wide for smooth 880px loop) -->
+    <path class="wave-a" fill="#F97316" fill-opacity="0.16"
+      d="M0,78 C220,56 220,100 440,78 C660,56 660,100 880,78 C1100,56 1100,100 1320,78 C1540,56 1540,100 1760,78 L1760,108 L0,108 Z"/>
+    <path class="wave-b" fill="#FBBF24" fill-opacity="0.12"
+      d="M0,84 C220,102 220,64 440,84 C660,102 660,64 880,84 C1100,102 1100,64 1320,84 C1540,102 1540,64 1760,84 L1760,108 L0,108 Z"/>
+
+    <!-- Footer copy -->
+    <text class="sans" x="440" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#F0F6FC">Building accessible software for students across Pakistan</text>
+    <text class="sans" x="440" y="62" text-anchor="middle" font-size="12" fill="#8B949E">Open to engineering collaborations, EdTech projects &amp; meaningful conversations</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="107" rx="12" fill="none" stroke="#30363D" stroke-width="1"/>
+</svg>
